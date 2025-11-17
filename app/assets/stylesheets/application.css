@@ -13,3 +13,16 @@
  *= require_tree .
  *= require_self
  */
+
+ label {
+  box-shadow: 10px 5px 5px red;
+  margin: 50px;
+  border-radius: 10px;
+  background-color: beige;
+ }
+ h1 {
+  box-shadow: 10px 5px 5px blue;
+  border-radius: 5px;
+  background-color: burlywood;
+  padding: 30px;
+ }
